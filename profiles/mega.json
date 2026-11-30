@@ -1,8 +1,11 @@
 {
   "name": "mega",
   "description": "Tudo compatível junto: core + vibe + builder + extras sem conflito conhecido",
-  "includes": ["builder"],
+  "includes": [
+    "builder"
+  ],
   "plugins": [
+    "ponytail",
     "plannotator",
     "opencode-notifier",
     "opencode-quota",
