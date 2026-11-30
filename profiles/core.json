@@ -1,0 +1,13 @@
+{
+  "name": "core",
+  "description": "Base segura e moderna para OpenCode",
+  "includes": [],
+  "plugins": [],
+  "mcp": [
+    "context7"
+  ],
+  "skills": [
+    "opencode-skills"
+  ],
+  "agents": []
+}

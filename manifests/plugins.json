@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "generated_at": "2026-11-30",
+  "items": [
+    {
+      "id": "ponytail",
+      "name": "Ponytail",
+      "category": "discipline",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "install": "opencode plugin add @dietrichgebert/ponytail",
+      "status": "stable",
+      "provides": [
+        "discipline",
+        "review"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "chisle"
+      ],
+      "notes": "Lazy-senior-dev ruleset; already installed in this environment.",
+      "source": "GH/NPM"
+    },
+    {
+      "id": "plannotator",
+      "name": "Plannotator",
+      "category": "workflow",
+      "url": "https://github.com/backnotprop/plannotator",
+      "install": "opencode plugin add @plannotator/opencode@latest",
+      "status": "stable",
+      "provides": [
+        "plan-review-ui"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "open-plan-annotator"
+      ],
+      "notes": "Annotate/review plans in UI.",
+      "source": "AOC/OCS"
+    },
+    {
+      "id": "opencode-notifier",
+      "name": "Notifier",
+      "category": "ux",
+      "url": "https://github.com/mohak34/opencode-notifier",
+      "install": "opencode plugin add @mohak34/opencode-notifier@latest",
+      "status": "stable",
+      "provides": [
+        "notifications"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "agent-notifications",
+        "ntfy"
+      ],
+      "notes": "Desktop notifications; consider silencing built-in notifications to avoid dupes.",
+      "source": "AOC/OCS"
+    },
+    {
+      "id": "opencode-quota",
+      "name": "Quota",
+      "category": "observability",
+      "url": "https://github.com/slkiser/opencode-quota",
+      "install": "opencode plugin add @slkiser/opencode-quota",
+      "status": "stable",
+      "provides": [
+        "quota-monitoring"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "usage-monitor",
+        "cache-stats"
+      ],
+      "notes": "Quota/token tracking.",
+      "source": "AOC/OCS"
+    },
+    {
+      "id": "opencode-pty",
+      "name": "PTY",
+      "category": "tooling",
+      "url": "https://github.com/shekohex/opencode-pty",
+      "install": "opencode plugin add opencode-pty",
+      "status": "stable",
+      "provides": [
+        "interactive-terminal"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [],
+      "notes": "Interactive/background PTY sessions; V2 may need package path per docs.",
+      "source": "AOC/OCS"
+    },
+    {
+      "id": "envsitter-guard",
+      "name": "Envsitter Guard",
+      "category": "security",
+      "url": "https://github.com/boxpositron/envsitter-guard",
+      "install": "opencode plugin add envsitter-guard",
+      "status": "stable",
+      "provides": [
+        "env-protection"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "rehydra",
+        "vibeguard"
+      ],
+      "notes": "Blocks reading/editing .env*; safer than secret-rewriting for simple protection.",
+      "source": "AOC"
+    },
+    {
+      "id": "dcp",
+      "name": "Dynamic Context Pruning",
+      "category": "context",
+      "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
+      "install": "opencode plugin add @tarquinen/opencode-dcp@latest",
+      "status": "beta",
+      "provides": [
+        "context-compression"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "context-mode",
+        "magic-context",
+        "openai-native-compaction"
+      ],
+      "notes": "EXCLUSIVE capability: context-compression. Development slowed per OCS.",
+      "source": "AOC/OCS"
+    },
+    {
+      "id": "context-mode",
+      "name": "Context Mode",
+      "category": "context",
+      "url": "https://github.com/mksglu/context-mode",
+      "install": "opencode plugin add context-mode",
+      "status": "stable",
+      "provides": [
+        "context-compression",
+        "tool-output-sandbox"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "dcp",
+        "magic-context"
+      ],
+      "notes": "EXCLUSIVE capability: context-compression. Popular; sandbox tool output.",
+      "source": "OCS/HOL"
+    },
+    {
+      "id": "opencode-mem",
+      "name": "OpenCode Mem",
+      "category": "memory",
+      "url": "https://github.com/tickernelz/opencode-mem",
+      "install": "opencode plugin add opencode-mem@latest",
+      "status": "stable",
+      "provides": [
+        "memory-primary"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "supermemory",
+        "mem0",
+        "honcho",
+        "working-memory"
+      ],
+      "notes": "EXCLUSIVE capability: memory-primary. Local vector memory; not supported on Intel Macs.",
+      "source": "AOC/OCS"
+    },
+    {
+      "id": "supermemory",
+      "name": "Supermemory",
+      "category": "memory",
+      "url": "https://github.com/supermemoryai/opencode-supermemory",
+      "install": "opencode plugin add opencode-supermemory",
+      "status": "stable",
+      "provides": [
+        "memory-primary"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "opencode-mem",
+        "mem0",
+        "honcho",
+        "working-memory"
+      ],
+      "notes": "EXCLUSIVE capability: memory-primary. Hosted, needs API key/login.",
+      "source": "OCS"
+    },
+    {
+      "id": "working-memory",
+      "name": "Working Memory",
+      "category": "memory",
+      "url": "https://github.com/sdwolf4103/opencode-working-memory",
+      "install": "opencode plugin add opencode-working-memory",
+      "status": "stable",
+      "provides": [
+        "memory-primary"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "opencode-mem",
+        "supermemory",
+        "mem0"
+      ],
+      "notes": "EXCLUSIVE capability: memory-primary. No extra LLM calls; survives compaction.",
+      "source": "OCS"
+    },
+    {
+      "id": "opencode-swarm",
+      "name": "OpenCode Swarm",
+      "category": "orchestration",
+      "url": "https://github.com/zaxbysauce/opencode-swarm",
+      "install": "bunx opencode-swarm install",
+      "status": "stable",
+      "provides": [
+        "orchestration"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "oh-my-opencode",
+        "micode",
+        "superpowers",
+        "ensemble"
+      ],
+      "notes": "EXCLUSIVE/heavy: orchestration. Installer disables built-in explore/general agents.",
+      "source": "AOC/HOL"
+    },
+    {
+      "id": "oh-my-opencode",
+      "name": "Oh My OpenCode / OpenAgent",
+      "category": "orchestration",
+      "url": "https://github.com/code-yeongyu/oh-my-opencode",
+      "install": "opencode plugin add oh-my-opencode",
+      "status": "stable",
+      "provides": [
+        "orchestration",
+        "agents",
+        "tools"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "oh-my-opencode-slim",
+        "opencode-swarm",
+        "micode"
+      ],
+      "notes": "EXCLUSIVE/heavy: orchestration. Large agent/tool surface; repo redirects to oh-my-openagent.",
+      "source": "AOC"
+    },
+    {
+      "id": "type-inject",
+      "name": "Type Inject",
+      "category": "devtools",
+      "url": "https://github.com/nick-vi/type-inject",
+      "install": "opencode plugin add @nick-vi/opencode-type-inject",
+      "status": "stable",
+      "provides": [
+        "ts-types"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [],
+      "notes": "Injects TS/Svelte type signatures on read.",
+      "source": "AOC/OCS"
+    },
+    {
+      "id": "snip",
+      "name": "snip",
+      "category": "context",
+      "url": "https://github.com/VincentHardouin/opencode-snip",
+      "install": "opencode plugin add opencode-snip",
+      "status": "stable",
+      "provides": [
+        "tool-output-filter"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "chisle"
+      ],
+      "notes": "Filters shell output to reduce tokens.",
+      "source": "AOC"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "mega",
+  "description": "Tudo compatível junto: core + vibe + builder + extras sem conflito conhecido",
+  "includes": ["builder"],
+  "plugins": [
+    "plannotator",
+    "opencode-notifier",
+    "opencode-quota",
+    "opencode-pty",
+    "envsitter-guard",
+    "type-inject",
+    "snip"
+  ],
+  "mcp": [
+    "context7",
+    "gh-grep",
+    "playwright",
+    "github-mcp",
+    "sentry"
+  ],
+  "skills": [
+    "opencode-skills",
+    "superpowers",
+    "anthropic-skills",
+    "mattpocock-skills",
+    "agency-agents"
+  ],
+  "agents": [
+    "agency-agents-full"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "vibe",
+  "description": "Vibe coding: core + browser + docs + memória leve",
+  "includes": [
+    "core"
+  ],
+  "plugins": [],
+  "mcp": [
+    "context7",
+    "playwright"
+  ],
+  "skills": [
+    "opencode-skills",
+    "superpowers"
+  ],
+  "agents": []
+}

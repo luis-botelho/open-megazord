@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "generated_at": "2026-11-30",
+  "items": [
+    {
+      "id": "context7",
+      "name": "Context7 MCP",
+      "category": "docs",
+      "url": "https://github.com/upstash/context7",
+      "install": "npx ctx7 setup --opencode",
+      "config": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@upstash/context7-mcp"
+        ]
+      },
+      "status": "stable",
+      "provides": [
+        "library-docs"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [],
+      "notes": "Up-to-date library docs/examples.",
+      "source": "OCS/CMP/PRL"
+    },
+    {
+      "id": "gh-grep",
+      "name": "Grep by Vercel (MCP)",
+      "category": "code-search",
+      "url": "https://mcp.grep.app",
+      "install": "add remote MCP URL",
+      "config": {
+        "type": "remote",
+        "url": "https://mcp.grep.app"
+      },
+      "status": "stable",
+      "provides": [
+        "code-search"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [],
+      "notes": "Keyless remote MCP for public GitHub code examples.",
+      "source": "PRL"
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright MCP",
+      "category": "browser",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "install": "add local MCP",
+      "config": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@playwright/mcp@latest"
+        ]
+      },
+      "status": "stable",
+      "provides": [
+        "browser-automation"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "browse-mcp",
+        "chrome-devtools-mcp"
+      ],
+      "notes": "Browser automation via accessibility snapshots. Overlaps browse; use one browser flow per task.",
+      "source": "CMP/PRL"
+    },
+    {
+      "id": "github-mcp",
+      "name": "GitHub MCP",
+      "category": "devtools",
+      "url": "https://github.com/github/github-mcp-server",
+      "install": "opencode mcp add github --url https://api.githubcopilot.com/mcp/",
+      "config": {
+        "type": "remote",
+        "url": "https://api.githubcopilot.com/mcp/",
+        "oauth": false,
+        "headers": {
+          "Authorization": "Bearer {env:GITHUB_PERSONAL_ACCESS_TOKEN}"
+        }
+      },
+      "status": "stable",
+      "provides": [
+        "github"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "gh-cli"
+      ],
+      "notes": "Large tool surface; scope by agent and disable by default if needed.",
+      "source": "PRL/CMP"
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry MCP",
+      "category": "observability",
+      "url": "https://github.com/getsentry/sentry-mcp",
+      "install": "opencode mcp add sentry --url https://mcp.sentry.dev/mcp",
+      "config": {
+        "type": "remote",
+        "url": "https://mcp.sentry.dev/mcp"
+      },
+      "status": "stable",
+      "provides": [
+        "observability"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [],
+      "notes": "Remote OAuth; useful for prod debugging.",
+      "source": "PRL"
+    },
+    {
+      "id": "filesystem",
+      "name": "Filesystem MCP",
+      "category": "files",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "install": "npx -y @modelcontextprotocol/server-filesystem <dir>",
+      "config": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@modelcontextprotocol/server-filesystem",
+          "."
+        ]
+      },
+      "status": "stable",
+      "provides": [
+        "filesystem-extra"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "builtin-files"
+      ],
+      "notes": "Only use for dirs outside project; scope tightly.",
+      "source": "CMP"
+    },
+    {
+      "id": "memory-mcp",
+      "name": "Memory MCP",
+      "category": "memory",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "install": "npx -y @modelcontextprotocol/server-memory",
+      "config": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@modelcontextprotocol/server-memory"
+        ]
+      },
+      "status": "stable",
+      "provides": [
+        "memory-primary"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "opencode-mem",
+        "supermemory"
+      ],
+      "notes": "EXCLUSIVE capability: memory-primary.",
+      "source": "CMP"
+    },
+    {
+      "id": "sequential-thinking",
+      "name": "Sequential Thinking MCP",
+      "category": "reasoning",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "install": "npx -y @modelcontextprotocol/server-sequential-thinking",
+      "config": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@modelcontextprotocol/server-sequential-thinking"
+        ]
+      },
+      "status": "stable",
+      "provides": [
+        "structured-reasoning"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "builtin-plan"
+      ],
+      "notes": "Try built-in plan/agent first; MCP adds overhead.",
+      "source": "CMP"
+    }
+  ]
+}

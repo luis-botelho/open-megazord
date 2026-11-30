@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "generated_at": "2026-11-30",
+  "rules": [
+    {
+      "capability": "context-compression",
+      "exclusive": true,
+      "notes": "Choose only one context compressor/pruner (DCP, Context Mode, Magic Context, OpenAI native compaction)."
+    },
+    {
+      "capability": "memory-primary",
+      "exclusive": true,
+      "notes": "Choose only one primary memory system (opencode-mem, supermemory, working-memory, memory MCP, etc.)."
+    },
+    {
+      "capability": "orchestration",
+      "exclusive": true,
+      "notes": "Avoid stacking heavy orchestration frameworks (Swarm, Oh My OpenCode, Micode, Superpowers-style SDD harnesses)."
+    },
+    {
+      "capability": "provider-auth:same-provider",
+      "exclusive": true,
+      "notes": "One auth plugin per provider/subscription path."
+    }
+  ],
+  "pairs": [
+    {
+      "a": "vibeguard",
+      "b": "rehydra",
+      "reason": "Both rewrite/redact request payloads; stacking can corrupt tool args."
+    },
+    {
+      "a": "chrome-devtools-plugin",
+      "b": "chrome-devtools-mcp",
+      "reason": "Duplicate CDP/browser-debug surface."
+    }
+  ]
+}

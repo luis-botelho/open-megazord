@@ -1,0 +1,21 @@
+{
+  "plugins": [
+    "@dietrichgebert/ponytail"
+  ],
+  "mcp": {
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": [
+          "/home/luis/.local/bin/browse",
+          "mcp"
+        ],
+        "cwd": "/home/luis",
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      }
+    }
+  }
+}

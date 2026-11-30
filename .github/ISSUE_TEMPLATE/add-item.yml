@@ -1,0 +1,31 @@
+name: Add plugin/MCP/skill
+description: Propose a new item for the catalog
+labels: [catalog]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [plugin, mcp, skill, agent-pack]
+    validations:
+      required: true
+  - type: textarea
+    id: install
+    attributes:
+      label: Install command/config
+  - type: textarea
+    id: conflicts
+    attributes:
+      label: Known conflicts/overlaps

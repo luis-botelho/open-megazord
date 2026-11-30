@@ -1,0 +1,18 @@
+{
+  "name": "builder",
+  "description": "Dev full-stack com QA/review/security",
+  "includes": [
+    "vibe"
+  ],
+  "plugins": [],
+  "mcp": [
+    "context7",
+    "playwright",
+    "github-mcp"
+  ],
+  "skills": [
+    "opencode-skills",
+    "superpowers"
+  ],
+  "agents": []
+}

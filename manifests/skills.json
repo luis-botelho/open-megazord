@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "generated_at": "2026-11-30",
+  "items": [
+    {
+      "id": "opencode-skills",
+      "name": "OpenCode native skills",
+      "category": "core",
+      "url": "https://opencode.ai/docs/skills",
+      "install": "built-in",
+      "status": "stable",
+      "provides": [
+        "skills"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [],
+      "notes": "Native SKILL.md discovery in .opencode/skills and compatible paths.",
+      "source": "OPD"
+    },
+    {
+      "id": "superpowers",
+      "name": "Superpowers",
+      "category": "workflow",
+      "url": "https://github.com/obra/superpowers",
+      "install": "per repo instructions / skills install",
+      "status": "stable",
+      "provides": [
+        "sdd-workflow"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [
+        "vibekit",
+        "a-team",
+        "ryugi"
+      ],
+      "notes": "Large methodology skill pack; pick one main SDD workflow.",
+      "source": "GH/OCS"
+    },
+    {
+      "id": "anthropic-skills",
+      "name": "Anthropic Skills",
+      "category": "catalog",
+      "url": "https://github.com/anthropics/skills",
+      "install": "npx skills add anthropics/skills or copy folder",
+      "status": "stable",
+      "provides": [
+        "general-skills"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [],
+      "notes": "Reference skill set; widely compatible.",
+      "source": "GH/OCS"
+    },
+    {
+      "id": "mattpocock-skills",
+      "name": "Matt Pocock Skills",
+      "category": "dev",
+      "url": "https://github.com/mattpocock/skills",
+      "install": "npx skills add mattpocock/skills",
+      "status": "stable",
+      "provides": [
+        "dev-skills"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [],
+      "notes": "Practical engineer skills; good for vibe coding.",
+      "source": "OCS"
+    },
+    {
+      "id": "agency-agents",
+      "name": "Agency Agents",
+      "category": "agents-pack",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "install": "scripts/install.sh --tool opencode",
+      "status": "stable",
+      "provides": [
+        "agent-personas"
+      ],
+      "conflicts_with": [],
+      "overlaps_with": [],
+      "notes": "283 specialist agents; OpenCode registers ~119 at once (upstream limit).",
+      "source": "GH"
+    }
+  ]
+}
