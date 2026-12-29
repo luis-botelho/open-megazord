@@ -2,9 +2,9 @@
 
 # 🦾 Open Megazord
 
-**O setup OpenCode curado, moderno e sem conflitos — com catálogo do ecossistema, perfis e caminho para fork.**
+**Central de desenvolvimento com Kilo, OpenCode e outros agentes.**
 
-*Tudo que existe está catalogado. Só o que combina junto entra no mega.*
+Inventário local, diagnóstico ACP, passagem de contexto e perfis para OpenCode.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![OpenCode](https://img.shields.io/badge/OpenCode-V2-black)](https://opencode.ai)
@@ -16,6 +16,20 @@
 
 ---
 
+## Comece sem instalar plugins
+
+Na raiz do repositório com Node.js 24 e Git, execute em PowerShell ou Bash.
+
+```sh
+node scripts/megazord.mjs doctor
+node scripts/megazord.mjs handoff .
+node --test tests/megazord.test.mjs
+```
+
+O primeiro comando busca executáveis no PATH. O segundo imprime um roteiro de retomada da raiz Git indicada. Troque o ponto pelo caminho do projeto. Nenhum dos dois envia uma tarefa a um modelo.
+
+[Guia de conexão, limites e decisões de arquitetura](docs/RUNTIMES.md) · [Catálogo de executáveis](manifests/runtimes.json)
+
 ## Por que existe
 
 Instalar "todas as extensões" de uma vez quebra: há plugins que fazem a mesma coisa (compressão de contexto, memória primária, orquestração, auth do mesmo provider). O **Open Megazord** resolve isso com:
@@ -25,13 +39,13 @@ Instalar "todas as extensões" de uma vez quebra: há plugins que fazem a mesma 
 - **Conflitos explícitos** — o que não pode coexistir fica documentado.
 - **Fork-friendly** — manifests JSON, CI de validação, templates de PR/issue.
 
-## ⚡ Quick Start
+## Perfil opcional do OpenCode (Bash)
 
 ```bash
 git clone https://github.com/luis-botelho/open-megazord.git
 cd open-megazord
-./scripts/install.sh --profile mega --dry-run
-./scripts/install.sh --profile mega
+bash scripts/install.sh --profile mega --dry-run
+bash scripts/install.sh --profile mega
 ```
 
 > O instalador é **safe mode** (não sobrescreve seu `opencode.json`). Ele cria base se faltar e mostra próximos passos. Merge automático completo vem após validação do catálogo.
@@ -43,7 +57,7 @@ cd open-megazord
 | `core` | base segura | 0 | 1 | 1 | 0 | 0 |
 | `vibe` | vibe coding | 0 | 2 | 2 | 0 | 0 |
 | `builder` | dev full-stack | 0 | 3 | 2 | 0 | 0 |
-| `mega` | tudo compatível | 7 | 5 | 5 | 1 | 0 |
+| `mega` | tudo compatível | 8 | 5 | 5 | 1 | 0 |
 
 ## 🦾 Stack Mega (compatível)
 

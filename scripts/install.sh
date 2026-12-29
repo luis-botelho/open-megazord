@@ -30,14 +30,14 @@ echo "Profile: $PROFILE"
 echo "Target:  $TARGET"
 echo
 
-mkdir -p "$TARGET"
-
 if [[ $DRY_RUN -eq 1 ]]; then
-  echo "[dry-run] Would merge configs/opencode.base.json into $TARGET/opencode.json"
-  echo "[dry-run] Would apply manifests based on $PROFILE_FILE"
+  echo "[dry-run] Would create $TARGET/opencode.json only if missing"
+  echo "[dry-run] Manual profile review: $PROFILE_FILE"
   echo "[dry-run] No changes made."
   exit 0
 fi
+
+mkdir -p "$TARGET"
 
 # Minimal safe merge: ensure opencode.json exists and keep existing keys.
 CONFIG="$TARGET/opencode.json"

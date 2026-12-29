@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "items": [
+    {"id":"kilo","name":"Kilo Code","bin":"kilo","args":["acp"],"status":"probe","url":"https://github.com/Kilo-Org/kilocode/blob/main/packages/kilo-docs/pages/code-with-ai/platforms/cli-reference.md"},
+    {"id":"opencode","name":"OpenCode","bin":"opencode","args":["acp"],"status":"probe","url":"https://opencode.ai/docs/cli/acp/"},
+    {"id":"pi","name":"Pi","bin":"pi","status":"inventory","url":"https://pi.dev/"},
+    {"id":"pi-acp","name":"Pi ACP","bin":"pi-acp","args":[],"status":"probe","url":"https://github.com/openclaw/acpx/tree/main/agents"},
+    {"id":"codex","name":"Codex CLI","bin":"codex","status":"inventory","url":"https://github.com/openai/codex"},
+    {"id":"codex-acp","name":"Codex ACP","bin":"codex-acp","args":[],"status":"probe","url":"https://github.com/agentclientprotocol/codex-acp"},
+    {"id":"claude","name":"Claude Code","bin":"claude","status":"inventory","url":"https://code.claude.com/"},
+    {"id":"claude-agent-acp","name":"Claude ACP","bin":"claude-agent-acp","args":[],"status":"probe","url":"https://github.com/agentclientprotocol/claude-agent-acp"},
+    {"id":"gemini","name":"Gemini CLI","bin":"gemini","args":["--acp"],"status":"probe","url":"https://github.com/google-gemini/gemini-cli"},
+    {"id":"copilot","name":"GitHub Copilot","bin":"copilot","args":["--acp","--stdio"],"status":"probe","url":"https://github.com/openclaw/acpx/tree/main/agents"},
+    {"id":"cursor","name":"Cursor Agent","bin":"cursor-agent","args":["acp"],"status":"probe","url":"https://github.com/openclaw/acpx/tree/main/agents"},
+    {"id":"goose","name":"Goose","bin":"goose","args":["acp"],"status":"probe","url":"https://github.com/openclaw/acpx/tree/main/agents"},
+    {"id":"antigravity","name":"Antigravity ACP","bin":"agy_acp_server","status":"inventory","url":"https://github.com/openclaw/acpx/tree/main/agents"},
+    {"id":"acpx","name":"ACPX","bin":"acpx","status":"inventory","url":"https://github.com/openclaw/acpx"},
+    {"id":"openclaw","name":"OpenClaw","bin":"openclaw","status":"inventory","url":"https://docs.openclaw.ai/tools/acp-agents-setup"}
+  ]
+}
